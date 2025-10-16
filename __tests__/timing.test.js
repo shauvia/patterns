@@ -1,9 +1,9 @@
-import { describe, it, expect } from "vitest";
-import {
-  isSongInPlaylist,
-  isAllEven,
-  haveEnoughFood,
-} from "../patterns/timing";
+// import { describe, it, expect } from "vitest";
+// import {
+//   isSongInPlaylist,
+//   isAllEven,
+//   haveEnoughFood,
+// } from "../patterns/timing";
 
 describe("isSongInPlaylist", () => {
   it("returns false for an empty playlist", () => {

@@ -22,6 +22,20 @@ export function sumToN(n) {
  * @returns `1` if n is 0
  */
 export function factorial(n) {
+  if (n === 0) {
+    return 1;
+  } else if (n < 0) {
+    return undefined;
+  } else if (typeof n !== "number") {
+    return NaN;
+  }
+  let i = 1;
+  let f = 1;
+  while (i <= n) {
+    f *= i;
+    i += 1;
+  }
+  return f;
   // TODO
 }
 
