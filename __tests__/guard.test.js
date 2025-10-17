@@ -1,5 +1,5 @@
-// import { describe, it, expect } from "vitest";
-// import { multiply, vote, concatenateStrings } from "../patterns/guard";
+import { describe, it, expect } from "vitest";
+import { multiply, vote, concatenateStrings } from "../patterns/guard";
 
 describe("multiply", () => {
   it("returns NaN if either argument is not a number", () => {

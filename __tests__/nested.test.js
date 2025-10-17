@@ -1,5 +1,5 @@
-// import { describe, it, expect } from "vitest";
-// import { makeBoard, makeTriangle, countLetter } from "../patterns/nested";
+import { describe, it, expect } from "vitest";
+import { makeBoard, makeTriangle, countLetter } from "../patterns/nested";
 
 describe("makeBoard", () => {
   it("returns null if either argument is not a number", () => {
